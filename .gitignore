@@ -1,2 +1,7 @@
 # Xcode
+.DS_Store
+.build/
+xcuserdata/
+DerivedData/
+build/
 
